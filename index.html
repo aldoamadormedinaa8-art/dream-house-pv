@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dream House PV — Inmobiliaria en Bahía de Banderas</title>
+  <meta name="description" content="Dream House PV — Tu agencia inmobiliaria de confianza en Bahía de Banderas, Puerto Vallarta. Casas, departamentos y terrenos en venta y renta." />
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-brand">
+        <img src="images/logo.png" alt="Dream House PV" class="nav-logo" />
+        <span class="nav-name">Dream House <span>PV</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+        <li><a href="#propiedades" class="nav-link">Propiedades</a></li>
+        <li><a href="#servicios" class="nav-link">Servicios</a></li>
+        <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+        <li><a href="#testimonios" class="nav-link">Testimonios</a></li>
+        <li><a href="#citas" class="nav-link">Agendar Cita</a></li>
+        <li><a href="#contacto" class="nav-link btn-nav">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="inicio">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tag">Bahía de Banderas · Puerto Vallarta</p>
+      <h1>Encuentra tu <span class="highlight">hogar soñado</span><br />junto al mar</h1>
+      <p class="hero-sub">Descubre propiedades únicas en uno de los destinos más bellos de México. Casas, condominios y terrenos en venta y renta con la asesoría que mereces.</p>
+      <div class="hero-buttons">
+        <a href="#propiedades" class="btn btn-primary">Ver Propiedades</a>
+        <a href="#citas" class="btn btn-outline">Agendar Cita</a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num" data-target="350">0</span><span>+</span>
+        <span class="stat-label">Propiedades</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="12">0</span><span>+</span>
+        <span class="stat-label">Años de experiencia</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="500">0</span><span>+</span>
+        <span class="stat-label">Familias felices</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SEARCH BAR ===== -->
+  <section class="search-section">
+    <div class="search-card">
+      <div class="search-tabs">
+        <button class="tab-btn active" data-tab="comprar">Comprar</button>
+        <button class="tab-btn" data-tab="rentar">Rentar</button>
+        <button class="tab-btn" data-tab="invertir">Invertir</button>
+      </div>
+      <div class="search-form">
+        <div class="search-field">
+          <i class="fas fa-map-marker-alt"></i>
+          <select>
+            <option value="">Ubicación</option>
+            <option>Bucerías</option>
+            <option>La Cruz de Huanacaxtle</option>
+            <option>Sayulita</option>
+            <option>Punta de Mita</option>
+            <option>Nuevo Vallarta</option>
+            <option>Puerto Vallarta</option>
+            <option>Guayabitos</option>
+          </select>
+        </div>
+        <div class="search-field">
+          <i class="fas fa-home"></i>
+          <select>
+            <option value="">Tipo de propiedad</option>
+            <option>Casa</option>
+            <option>Departamento</option>
+            <option>Terreno</option>
+            <option>Villa</option>
+            <option>Condominio</option>
+          </select>
+        </div>
+        <div class="search-field">
+          <i class="fas fa-dollar-sign"></i>
+          <select>
+            <option value="">Precio máximo</option>
+            <option>$500,000 USD</option>
+            <option>$1,000,000 USD</option>
+            <option>$2,500,000 USD</option>
+            <option>$5,000,000 USD</option>
+            <option>$10,000,000+ USD</option>
+          </select>
+        </div>
+        <button class="btn btn-primary search-btn"><i class="fas fa-search"></i> Buscar</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROPIEDADES DESTACADAS ===== -->
+  <section class="section" id="propiedades">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Listados Exclusivos</p>
+        <h2 class="section-title">Propiedades Destacadas</h2>
+        <p class="section-sub">Selección curada de las mejores propiedades en la Riviera Nayarit y Puerto Vallarta</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="todos">Todos</button>
+        <button class="filter-btn" data-filter="venta">En Venta</button>
+        <button class="filter-btn" data-filter="sayulita">Sayulita</button>
+        <button class="filter-btn" data-filter="vallarta">Puerto Vallarta</button>
+        <button class="filter-btn" data-filter="lujo">Lujo</button>
+      </div>
+
+      <div class="properties-grid">
+
+        <!-- 1. Casa Encantada -->
+        <div class="property-card" data-filter="venta lujo">
+          <div class="property-img-wrap">
+            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&q=80" alt="Casa Encantada Costa Careyes" loading="lazy" />
+            <span class="prop-badge venta">En Venta</span>
+            <span class="prop-badge featured">Destacado</span>
+            <button class="fav-btn"><i class="far fa-heart"></i></button>
+          </div>
+          <div class="property-info">
+            <p class="prop-location"><i class="fas fa-map-marker-alt"></i> 1 Punta Playa Rosa, Costa Careyes, Costa Alegre</p>
+            <h3 class="prop-title">Casa Encantada | Costa Careyes</h3>
+            <p class="prop-desc">Impresionante residencia frente al mar en el exclusivo desarrollo de Costa Careyes. Arquitectura única con vistas panorámicas al Pacífico.</p>
+            <p class="prop-price">$10,000,000 <span>USD</span></p>
+            <div class="prop-features">
+              <span><i class="fas fa-bed"></i> 6 Rec</span>
+              <span><i class="fas fa-swimming-pool"></i> Alberca</span>
+              <span><i class="fas fa-umbrella-beach"></i> Frente al Mar</span>
+            </div>
+            <div class="prop-actions">
+              <a href="#contacto" class="btn btn-sm btn-primary">Ver Detalles</a>
+              <a href="https://wa.me/523222454241?text=Hola%2C%20me%20interesa%20Casa%20Encantada%20en%20Costa%20Careyes" target="_blank" class="btn btn-sm btn-whatsapp"><i class="fab fa-whatsapp"></i> Consultar</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. KALIVA -->
+        <div class="property-card" data-filter="venta sayulita lujo">
+          <div class="property-img-wrap">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80" alt="KALIVA Sayulita" loading="lazy" />
+            <span class="prop-badge venta">En Venta</span>
+            <button class="fav-btn"><i class="far fa-heart"></i></button>
+          </div>
+          <div class="property-info">
+            <p class="prop-location"><i class="fas fa-map-marker-alt"></i> 100 Manuel Sánchez, Sayulita, Riviera Nayarit</p>
+            <h3 class="prop-title">KALIVA</h3>
+            <p class="prop-desc">Extraordinaria propiedad de lujo en Sayulita. Diseño contemporáneo con acabados de primera y amenidades de resort privado.</p>
+            <p class="prop-price">$3,800,000 <span>USD</span></p>
+            <div class="prop-features">
+              <span><i class="fas fa-bed"></i> 8 Rec</span>
+              <span><i class="fas fa-bath"></i> 8 Baños</span>
+              <span><i class="fas fa-swimming-pool"></i> Alberca</span>
+            </div>
+            <div class="prop-actions">
+              <a href="#contacto" class="btn btn-sm btn-primary">Ver Detalles</a>
+              <a href="https://wa.me/523222454241?text=Hola%2C%20me%20interesa%20KALIVA%20en%20Sayulita" target="_blank" class="btn btn-sm btn-whatsapp"><i class="fab fa-whatsapp"></i> Consultar</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. NAWALLI Puerto Vallarta -->
+        <div class="property-card" data-filter="venta vallarta lujo">
+          <div class="property-img-wrap">
+            <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=600&q=80" alt="NAWALLI Puerto Vallarta" loading="lazy" />
+            <span class="prop-badge venta">En Venta</span>
+            <button class="fav-btn"><i class="far fa-heart"></i></button>
+          </div>
+          <div class="property-info">
+            <p class="prop-location"><i class="fas fa-map-marker-alt"></i> 539 Calle Matamoros, Centro Norte, Puerto Vallarta</p>
+            <h3 class="prop-title">NAWALLI — Puerto Vallarta</h3>
+            <p class="prop-desc">Imponente casona boutique en el corazón histórico de Puerto Vallarta. Perfecta para uso residencial o como proyecto de hospitalidad de lujo.</p>
+            <p class="prop-price">$2,950,000 <span>USD</span></p>
+            <div class="prop-features">
+              <span><i class="fas fa-bed"></i> 9 Rec</span>
+              <span><i class="fas fa-bath"></i> 10 Baños</span>
+              <span><i class="fas fa-city"></i> Centro Histórico</span>
+            </div>
+            <div class="prop-actions">
+              <a href="#contacto" class="btn btn-sm btn-primary">Ver Detalles</a>
+              <a href="https://wa.me/523222454241?text=Hola%2C%20me%20interesa%20NAWALLI%20en%20Puerto%20Vallarta" target="_blank" class="btn btn-sm btn-whatsapp"><i class="fab fa-whatsapp"></i> Consultar</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Hansay Home 2 -->
+        <div class="property-card" data-filter="venta sayulita">
+          <div class="property-img-wrap">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=80" alt="Hansay Home 2 Sayulita" loading="lazy" />
+            <span class="prop-badge venta">En Venta</span>
+            <button class="fav-btn"><i class="far fa-heart"></i></button>
+          </div>
+          <div class="property-info">
+            <p class="prop-location"><i class="fas fa-map-marker-alt"></i> 21 Av. del Palmar, Sayulita, Riviera Nayarit</p>
+            <h3 class="prop-title">Hansay Home 2</h3>
+            <p class="prop-desc">Elegante residencia en una de las avenidas más codiciadas de Sayulita. Diseño moderno tropical con jardines exuberantes y acabados de alto nivel.</p>
+            <p class="prop-price">$2,500,000 <span>USD</span></p>
+            <div class="prop-features">
+              <span><i class="fas fa-bed"></i> 4 Rec</span>
+              <span><i class="fas fa-bath"></i> 5 Baños</span>
+              <span><i class="fas fa-tree"></i> Jardín Tropical</span>
+            </div>
+            <div class="prop-actions">
+              <a href="#contacto" class="btn btn-sm btn-primary">Ver Detalles</a>
+              <a href="https://wa.me/523222454241?text=Hola%2C%20me%20interesa%20Hansay%20Home%202%20en%20Sayulita" target="_blank" class="btn btn-sm btn-whatsapp"><i class="fab fa-whatsapp"></i> Consultar</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Casa Isla Tortuga -->
+        <div class="property-card" data-filter="venta lujo">
+          <div class="property-img-wrap">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=80" alt="Casa Isla Tortuga Nuevo Vallarta" loading="lazy" />
+            <span class="prop-badge venta">En Venta</span>
+            <button class="fav-btn"><i class="far fa-heart"></i></button>
+          </div>
+          <div class="property-info">
+            <p class="prop-location"><i class="fas fa-map-marker-alt"></i> 167 Isla Tortuga, El Tigre, Nuevo Vallarta Oeste</p>
+            <h3 class="prop-title">Casa Isla Tortuga</h3>
+            <p class="prop-desc">Lujosa villa en el exclusivo fraccionamiento El Tigre, Nuevo Vallarta. Canal al fondo, cancha de golf, marina y acceso a playa privada.</p>
+            <p class="prop-price">$2,300,000 <span>USD</span></p>
+            <div class="prop-features">
+              <span><i class="fas fa-bed"></i> 5 Rec</span>
+              <span><i class="fas fa-bath"></i> 6 Baños</span>
+              <span><i class="fas fa-water"></i> Frente al Canal</span>
+            </div>
+            <div class="prop-actions">
+              <a href="#contacto" class="btn btn-sm btn-primary">Ver Detalles</a>
+              <a href="https://wa.me/523222454241?text=Hola%2C%20me%20interesa%20Casa%20Isla%20Tortuga%20en%20Nuevo%20Vallarta" target="_blank" class="btn btn-sm btn-whatsapp"><i class="fab fa-whatsapp"></i> Consultar</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. Villa Regino -->
+        <div class="property-card" data-filter="venta lujo">
+          <div class="property-img-wrap">
+            <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=600&q=80" alt="Villa Regino San Pancho" loading="lazy" />
+            <span class="prop-badge venta">En Venta</span>
+            <button class="fav-btn"><i class="far fa-heart"></i></button>
+          </div>
+          <div class="property-info">
+            <p class="prop-location"><i class="fas fa-map-marker-alt"></i> 25 Africa, San Pancho, Riviera Nayarit</p>
+            <h3 class="prop-title">Villa Regino</h3>
+            <p class="prop-desc">Majestuosa villa boutique en el pintoresco San Pancho. Ideal para renta vacacional o residencia privada con múltiples recámaras y jardines.</p>
+            <p class="prop-price">$2,100,000 <span>USD</span></p>
+            <div class="prop-features">
+              <span><i class="fas fa-bed"></i> 8 Rec</span>
+              <span><i class="fas fa-bath"></i> 9 Baños</span>
+              <span><i class="fas fa-swimming-pool"></i> Alberca</span>
+            </div>
+            <div class="prop-actions">
+              <a href="#contacto" class="btn btn-sm btn-primary">Ver Detalles</a>
+              <a href="https://wa.me/523222454241?text=Hola%2C%20me%20interesa%20Villa%20Regino%20en%20San%20Pancho" target="_blank" class="btn btn-sm btn-whatsapp"><i class="fab fa-whatsapp"></i> Consultar</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="section-cta">
+        <a href="https://protierrapartners.com/" target="_blank" class="btn btn-primary btn-lg">Ver todos los listados <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICIOS ===== -->
+  <section class="section section-alt" id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Lo que hacemos</p>
+        <h2 class="section-title">Nuestros Servicios</h2>
+        <p class="section-sub">Te acompañamos en cada paso del camino hacia tu propiedad ideal</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-search-location"></i></div>
+          <h3>Compra de Propiedades</h3>
+          <p>Te guiamos en la búsqueda y adquisición de tu propiedad ideal, desde la búsqueda hasta la firma de escrituras.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-key"></i></div>
+          <h3>Renta y Arrendamiento</h3>
+          <p>Conectamos inquilinos con propietarios. Administramos contratos, garantías y procesos de arrendamiento.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+          <h3>Inversión Inmobiliaria</h3>
+          <p>Analizamos el mercado y te asesoramos para maximizar tu retorno de inversión en el corredor turístico.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-home"></i></div>
+          <h3>Administración de Propiedades</h3>
+          <p>Gestionamos tu propiedad de forma integral: mantenimiento, rentas vacacionales y cobranza.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-file-contract"></i></div>
+          <h3>Asesoría Legal</h3>
+          <p>Contamos con equipo jurídico especializado en derecho inmobiliario para proteger tu inversión.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-camera"></i></div>
+          <h3>Valuación y Marketing</h3>
+          <p>Valuamos tu propiedad a precio justo y la promocionamos con fotografía profesional y estrategia digital.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== POR QUÉ ELEGIRNOS / VALORES ===== -->
+  <section class="section values-section" id="nosotros">
+    <div class="container">
+      <div class="values-layout">
+        <div class="values-img-col">
+          <div class="values-img-stack">
+            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=500&q=80" alt="Equipo Dream House PV" class="img-main" />
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400&q=80" alt="Propiedad en la playa" class="img-secondary" />
+            <div class="values-exp-badge">
+              <span class="exp-num">12</span>
+              <span class="exp-text">Años de<br/>experiencia</span>
+            </div>
+          </div>
+        </div>
+        <div class="values-content-col">
+          <p class="section-tag">¿Por qué elegirnos?</p>
+          <h2 class="section-title">Tu sueño es nuestra<br/>misión</h2>
+          <p class="values-desc">Somos una agencia inmobiliaria con raíces en Bahía de Banderas. Conocemos cada rincón de esta región, desde las costas de Punta de Mita hasta los encantadores pueblos de Sayulita y Bucerías. Nuestro equipo trabaja con integridad, pasión y conocimiento local para hacer realidad el hogar de tus sueños.</p>
+          <div class="values-list">
+            <div class="value-item">
+              <div class="value-icon"><i class="fas fa-handshake"></i></div>
+              <div>
+                <h4>Transparencia total</h4>
+                <p>Sin costos ocultos, sin sorpresas. Te explicamos cada paso del proceso.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon"><i class="fas fa-map-marked-alt"></i></div>
+              <div>
+                <h4>Conocimiento local</h4>
+                <p>Llevamos más de 12 años viviendo y trabajando en Bahía de Banderas.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon"><i class="fas fa-shield-alt"></i></div>
+              <div>
+                <h4>Seguridad jurídica</h4>
+                <p>Asesoría legal especializada para proteger tu inversión en todo momento.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon"><i class="fas fa-clock"></i></div>
+              <div>
+                <h4>Disponibilidad 24/7</h4>
+                <p>Estamos siempre disponibles para responder tus dudas y acompañarte.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ZONAS ===== -->
+  <section class="section section-alt zonas-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Dónde estamos</p>
+        <h2 class="section-title">Zonas que Cubrimos</h2>
+        <p class="section-sub">Propiedades en los destinos más exclusivos del corredor Riviera Nayarit · Puerto Vallarta</p>
+      </div>
+      <div class="zonas-grid">
+
+        <!-- Fila 1 -->
+        <div class="zona-card">
+          <img src="https://images.unsplash.com/photo-1577158445641-d6f13acc6e06?w=600&q=85" alt="Sayulita, Nayarit" />
+          <div class="zona-overlay">
+            <h3>Sayulita</h3>
+            <p>37 propiedades</p>
+          </div>
+        </div>
+        <div class="zona-card zona-large">
+          <img src="https://images.unsplash.com/photo-1637576305711-23d3b0f72881?w=900&q=85" alt="Punta de Mita, Nayarit" />
+          <div class="zona-overlay">
+            <h3>Punta de Mita</h3>
+            <p>48 propiedades</p>
+          </div>
+        </div>
+
+        <!-- Fila 2 -->
+        <div class="zona-card zona-large">
+          <img src="https://images.unsplash.com/photo-1572818927875-9aa8d8fc22c0?w=900&q=85" alt="Nuevo Vallarta, Nayarit" />
+          <div class="zona-overlay">
+            <h3>Nuevo Vallarta</h3>
+            <p>92 propiedades</p>
+          </div>
+        </div>
+        <div class="zona-card">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=85" alt="Bucerías, Nayarit" />
+          <div class="zona-overlay">
+            <h3>Bucerías</h3>
+            <p>65 propiedades</p>
+          </div>
+        </div>
+
+        <!-- Fila 3 -->
+        <div class="zona-card">
+          <img src="https://images.unsplash.com/photo-1563723876511-99c7ac0ae81c?w=600&q=85" alt="La Cruz de Huanacaxtle, Nayarit" />
+          <div class="zona-overlay">
+            <h3>La Cruz de Huanacaxtle</h3>
+            <p>53 propiedades</p>
+          </div>
+        </div>
+        <div class="zona-card">
+          <img src="https://images.unsplash.com/photo-1547047549-0d757aaa848a?w=600&q=85" alt="Puerto Vallarta · Zona Vega" />
+          <div class="zona-overlay">
+            <h3>Puerto Vallarta · Vega</h3>
+            <p>74 propiedades</p>
+          </div>
+        </div>
+        <div class="zona-card">
+          <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600&q=85" alt="Guayabitos, Nayarit" />
+          <div class="zona-overlay">
+            <h3>Guayabitos</h3>
+            <p>28 propiedades</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIOS ===== -->
+  <section class="section testimonios-section" id="testimonios">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Lo que dicen nuestros clientes</p>
+        <h2 class="section-title">Historias de Éxito</h2>
+      </div>
+      <div class="testimonios-slider" id="testimoniosSlider">
+        <div class="testimonios-track" id="testimoniosTrack">
+
+          <div class="testimonio-card">
+            <div class="stars">★★★★★</div>
+            <p class="testimonio-text">"Dream House PV nos ayudó a encontrar el condominio perfecto en La Cruz. El proceso fue transparente y sin complicaciones. ¡Totalmente recomendados!"</p>
+            <div class="testimonio-author">
+              <div class="author-avatar">MC</div>
+              <div>
+                <strong>María y Carlos López</strong>
+                <span>Compraron en La Cruz de Huanacaxtle</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonio-card">
+            <div class="stars">★★★★★</div>
+            <p class="testimonio-text">"Llegué a México buscando una propiedad de inversión y el equipo de Dream House PV me guió perfectamente. Ya tengo mi villa en Punta de Mita generando renta."</p>
+            <div class="testimonio-author">
+              <div class="author-avatar">JW</div>
+              <div>
+                <strong>James Wilson</strong>
+                <span>Inversión en Punta de Mita</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonio-card">
+            <div class="stars">★★★★★</div>
+            <p class="testimonio-text">"Excelente servicio, muy profesionales. Nos encontraron una casa preciosa en Bucerías dentro de nuestro presupuesto. El equipo siempre estuvo disponible para resolver nuestras dudas."</p>
+            <div class="testimonio-author">
+              <div class="author-avatar">AR</div>
+              <div>
+                <strong>Ana Rodríguez</strong>
+                <span>Compró en Bucerías</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonio-card">
+            <div class="stars">★★★★★</div>
+            <p class="testimonio-text">"Renté mi propiedad con su servicio de administración. Gestión impecable, pagos puntuales y huéspedes de calidad. 100% recomiendo confiar en Dream House PV."</p>
+            <div class="testimonio-author">
+              <div class="author-avatar">RM</div>
+              <div>
+                <strong>Roberto Méndez</strong>
+                <span>Administración de propiedad vacacional</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div class="slider-controls">
+        <button class="slider-btn" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+        <div class="slider-dots" id="sliderDots"></div>
+        <button class="slider-btn" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AGENDAR CITA ===== -->
+  <section class="section section-alt citas-section" id="citas">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Reserva tu espacio</p>
+        <h2 class="section-title">Agenda una Cita</h2>
+        <p class="section-sub">Elige el día y la hora que mejor te convengan y uno de nuestros asesores estará contigo</p>
+      </div>
+      <div class="citas-layout">
+        <div class="calendar-wrapper">
+          <div class="calendar-header">
+            <button id="prevMonth"><i class="fas fa-chevron-left"></i></button>
+            <h3 id="calMonthYear"></h3>
+            <button id="nextMonth"><i class="fas fa-chevron-right"></i></button>
+          </div>
+          <div class="calendar-weekdays">
+            <span>Dom</span><span>Lun</span><span>Mar</span><span>Mié</span><span>Jue</span><span>Vie</span><span>Sáb</span>
+          </div>
+          <div class="calendar-days" id="calDays"></div>
+          <div class="time-slots" id="timeSlots" style="display:none;">
+            <h4>Horarios disponibles:</h4>
+            <div class="slots-grid" id="slotsGrid"></div>
+          </div>
+        </div>
+        <div class="cita-form-wrapper">
+          <form id="citaForm" class="cita-form">
+            <h3>Datos de contacto</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Nombre completo *</label>
+                <input type="text" id="citaNombre" placeholder="Tu nombre" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Teléfono *</label>
+                <input type="tel" id="citaTel" placeholder="+52 322 000 0000" required />
+              </div>
+              <div class="form-group">
+                <label>Email *</label>
+                <input type="email" id="citaEmail" placeholder="correo@ejemplo.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Tipo de servicio *</label>
+              <select id="citaServicio" required>
+                <option value="">Selecciona un servicio</option>
+                <option>Compra de propiedad</option>
+                <option>Renta de propiedad</option>
+                <option>Inversión inmobiliaria</option>
+                <option>Administración de propiedad</option>
+                <option>Valuación de propiedad</option>
+                <option>Asesoría legal</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Fecha y hora seleccionada</label>
+              <input type="text" id="citaFechaHora" placeholder="Selecciona en el calendario" readonly />
+            </div>
+            <div class="form-group">
+              <label>Mensaje adicional</label>
+              <textarea id="citaMensaje" rows="3" placeholder="¿Algo específico que quieras tratar?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fas fa-calendar-check"></i> Confirmar Cita
+            </button>
+          </form>
+          <div id="citaSuccess" class="cita-success" style="display:none;">
+            <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+            <h3>¡Cita agendada!</h3>
+            <p id="citaConfirmMsg"></p>
+            <p>Te contactaremos pronto para confirmar.</p>
+            <a href="https://wa.me/523222454241" target="_blank" class="btn btn-whatsapp btn-lg"><i class="fab fa-whatsapp"></i> Confirmar por WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <section class="section contacto-section" id="contacto">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Hablemos</p>
+        <h2 class="section-title">Contáctanos</h2>
+        <p class="section-sub">Estamos listos para ayudarte a encontrar la propiedad de tus sueños</p>
+      </div>
+      <div class="contacto-layout">
+        <div class="contacto-info">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4>Oficina</h4>
+              <p>Bahía de Banderas, Nayarit<br/>Riviera Nayarit, México</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+            <div>
+              <h4>WhatsApp</h4>
+              <a href="https://wa.me/523222454241">+52 322 245 4241</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:info@dreamhousepv.com">info@dreamhousepv.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h4>Horario</h4>
+              <p>Lunes – Sábado: 9:00 – 19:00<br/>Domingo: Con cita previa</p>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://www.facebook.com/dreamhousepv/" target="_blank" class="social-btn facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/dreamhousepv/" target="_blank" class="social-btn instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/523222454241" target="_blank" class="social-btn whatsapp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <form class="contacto-form" id="contactoForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Nombre *</label>
+              <input type="text" placeholder="Tu nombre completo" required />
+            </div>
+            <div class="form-group">
+              <label>Teléfono *</label>
+              <input type="tel" placeholder="+52 322 000 0000" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email *</label>
+            <input type="email" placeholder="correo@ejemplo.com" required />
+          </div>
+          <div class="form-group">
+            <label>¿En qué podemos ayudarte?</label>
+            <select>
+              <option value="">Selecciona un tema</option>
+              <option>Comprar una propiedad</option>
+              <option>Rentar una propiedad</option>
+              <option>Vender mi propiedad</option>
+              <option>Información sobre inversiones</option>
+              <option>Otro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Mensaje *</label>
+            <textarea rows="4" placeholder="Cuéntanos sobre tu propiedad ideal..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Enviar Mensaje <i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo.png" alt="Dream House PV" class="footer-logo" />
+          <p>Tu agencia inmobiliaria de confianza en Bahía de Banderas. Hacemos realidad el hogar de tus sueños en la Riviera Nayarit.</p>
+          <div class="footer-socials">
+            <a href="https://www.facebook.com/dreamhousepv/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/dreamhousepv/" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/523222454241" target="_blank"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Propiedades</h4>
+          <ul>
+            <li><a href="#propiedades">Casas en Venta</a></li>
+            <li><a href="#propiedades">Departamentos</a></li>
+            <li><a href="#propiedades">Terrenos</a></li>
+            <li><a href="#propiedades">Rentas Vacacionales</a></li>
+            <li><a href="#propiedades">Inversiones</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Zonas</h4>
+          <ul>
+            <li><a href="#propiedades">Punta de Mita</a></li>
+            <li><a href="#propiedades">Nuevo Vallarta</a></li>
+            <li><a href="#propiedades">Bucerías</a></li>
+            <li><a href="#propiedades">La Cruz de Huanacaxtle</a></li>
+            <li><a href="#propiedades">Sayulita</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="https://wa.me/523222454241">+52 322 245 4241</a></li>
+            <li><a href="mailto:info@dreamhousepv.com">info@dreamhousepv.com</a></li>
+            <li><a href="#citas">Agendar una cita</a></li>
+            <li><a href="#servicios">Nuestros servicios</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2024 Dream House PV. Todos los derechos reservados. Bahía de Banderas, Nayarit, México.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== WHATSAPP FLOAT ===== -->
+  <a href="https://wa.me/523222454241?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20propiedades." target="_blank" class="whatsapp-float" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="wa-tooltip">¡Escríbenos!</span>
+  </a>
+
+  <!-- ===== CHATBOT ===== -->
+  <div class="chatbot-wrapper" id="chatbotWrapper">
+    <button class="chatbot-toggle" id="chatbotToggle" aria-label="Chat">
+      <i class="fas fa-comment-dots" id="chatIcon"></i>
+      <i class="fas fa-times" id="chatClose" style="display:none;"></i>
+      <span class="chat-badge" id="chatBadge">1</span>
+    </button>
+    <div class="chatbot-box" id="chatbotBox">
+      <div class="chat-header">
+        <img src="images/logo.png" alt="Dream House PV" />
+        <div>
+          <strong>Dream House PV</strong>
+          <span class="chat-status"><span class="status-dot"></span> En línea</span>
+        </div>
+        <button class="chat-minimize" id="chatMinimize"><i class="fas fa-minus"></i></button>
+      </div>
+      <div class="chat-messages" id="chatMessages"></div>
+      <div class="chat-quick-replies" id="chatQuickReplies"></div>
+      <div class="chat-input-area">
+        <input type="text" id="chatInput" placeholder="Escribe tu mensaje..." />
+        <button id="chatSend"><i class="fas fa-paper-plane"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/calendar.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>
